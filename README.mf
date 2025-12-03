@@ -1,0 +1,16 @@
+TP 7 : Mixins
+
+Exercice 1
+Objectif pédagogique
+Découvrir l’utilisation des classes Mixins pour enrichir des classes principales avec des 
+
+TP7/images/Ex2.png
+
+
+Exercice 2
+Objectif pédagogique
+Approfondir l’usage des mixins en Python pour structurer des comportements transversaux tels que la journalisation, l’historique des modifications et la sérialisation, en favorisant la réutilisabilité et la séparation des responsabilités.
+
+
+Exercice 3
+TP7/images/Ex3.png
